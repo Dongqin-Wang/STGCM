@@ -178,9 +178,9 @@ def main(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--dataset', type=str, default='yelp', help="Dataset name")
+    parser.add_argument('--dataset', type=str, default='ml-1m', help="Dataset name")
     parser.add_argument('--version', type=int, default=1, help="Dataset version")
-    parser.add_argument('--batch_size', type=int, default=512, help="Batch size")
+    parser.add_argument('--batch_size', type=int, default=1024, help="Batch size")
     parser.add_argument('--dim', type=int, default=64, help="Embedding dimension")
     parser.add_argument('--lr', type=float, default=5e-3, help="Learning rate")
     parser.add_argument('--offset', type=float, default=3.5, help="Rating threshold")
@@ -189,7 +189,7 @@ if __name__ == '__main__':
     parser.add_argument('--n_layers', type=int, default=5, help="Number of negative graph GNN layers")
     parser.add_argument('--o_layers', type=int, default=4, help="Number of original graph GNN layers")
     parser.add_argument('--epoch', type=int, default=1000, help="Total epochs")
-    parser.add_argument('--reg', type=float, default=0.05, help="Regularization coefficient")
+    parser.add_argument('--reg', type=float, default=0.1, help="Regularization coefficient")
     args = parser.parse_args()
 
     # 打印参数
